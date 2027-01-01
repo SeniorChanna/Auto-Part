@@ -1,0 +1,6 @@
+{
+  "name": "Indus Auto Parts",
+  "description": "Trusted automotive spare parts supplier and retailer since 2006. Headquartered in Karachi, Pakistan with 3+ stores worldwide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
